@@ -1,30 +1,22 @@
 
 # About Me
+I am a quantitative finance professional and researcher with a background in financial economics, financial engineering, risk management, and computational methods. My work focuses on developing, implementing, and evaluating quantitative models for financial markets, portfolio analysis, risk measurement, and systematic investment strategies.
 
-I am a Quantitative Risk Analyst with 6+ years of experience in 
-asset management and banking, specializing in market risk 
-modeling, derivatives analytics, and volatility forecasting. My 
-work combines statistical modeling, computational methods, and 
-applied risk research across multi-asset portfolios.
+My research interests span quantitative research, financial econometrics, asset pricing, market microstructure, algorithmic trading, derivatives analytics, and machine learning applications in finance. I am particularly interested in understanding how market dynamics, changing regimes, liquidity conditions, and model uncertainty affect the reliability and performance of quantitative strategies.
 
-In quantitative risk, my focus is on building and validating 
-risk frameworks, Historical VaR, CVaR, Expected Shortfall, and 
-Monte Carlo simulation with strong emphasis on backtesting, 
-model governance, and robustness across changing market regimes. 
-I build interpretable and production ready risk models that 
-translate empirical research into practical risk monitoring and 
-investment decision-making systems.
+Research Interests
 
-Alongside risk modeling, I work extensively in derivatives 
-analytics, including options pricing, Greeks, volatility surface 
-construction, and structured product analysis across equities, 
-FX, and fixed income. I also apply machine learning techniques, XGBoost, LSTM, and feature engineering to risk estimation, 
-volatility forecasting, and signal research.
+Quantitative Research & Systematic Trading: Alpha generation, signal research, alpha decay, factor models, portfolio construction, backtesting, and algorithmic trading.
 
-My long-term goal is to advance **quantitative risk research**, 
-developing more robust and adaptive risk frameworks that perform 
-reliably across market regimes, asset classes, and evolving 
-regulatory environments.
+Quantitative Risk Management: Market risk, credit risk, liquidity risk, VaR, Expected Shortfall, stress testing, scenario analysis, and model validation.
+
+Financial Engineering & Derivatives: Derivatives pricing, options analytics, Greeks, volatility modeling, volatility surfaces, and hedging.
+
+Financial Econometrics: Time-series analysis, GARCH models, statistical inference, asset pricing, and regime-switching models.
+
+Machine Learning & AI in Finance: Predictive modeling, feature engineering, anomaly detection, regime classification, and ML-driven financial research.
+
+Market Microstructure: Price formation, liquidity, execution costs, market impact, and trading strategy performance.
 
 ---
 
@@ -35,113 +27,47 @@ regulatory environments.
 
 ---
 
-## Research Focus
+## Current Research & Projects
 
-My quantitative research spans market risk modeling and 
-derivatives analytics across the full model lifecycle:
+I am developing independent quantitative research projects focused on financial-market inefficiencies, adaptive modeling, and risk measurement.
 
-- Market risk framework development — VaR, CVaR, Expected Shortfall, stress testing
-- Volatility modeling — GARCH, HAR-RV, rolling volatility, regime analysis
-- Derivatives analytics — options pricing, Greeks, implied vs realized volatility
-- Model validation — SR 11-7 conceptual soundness, backtesting, out-of-sample testing
-- Machine learning for risk — XGBoost, LSTM, walk-forward validation
-- Automated risk monitoring — drawdown detection, exposure thresholds, reporting pipelines
+Research Area
 
-I primarily work across **equities, FX, fixed income, and 
-options**, focusing on model robustness, interpretability, and 
-production-ready risk systems.
+Focus
 
----
+AlphaLab
 
-## Quantitative Research Projects
+Regime-aware alpha discovery, signal decay, crowding, and adaptive systematic trading
 
-### 1. VaR, CVaR & Expected Shortfall Modeling
-Built Historical VaR, Parametric VaR, and Monte Carlo-based 
-Expected Shortfall frameworks with full backtesting workflows — 
-VaR exception analysis, breach reporting, and model limitation 
-documentation aligned with internal governance standards.
+Tail Risk Research
 
-### 2. GARCH & Volatility Forecasting
-Developed GARCH, EGARCH, and HAR-RV volatility forecasting 
-models with rolling estimation windows. Evaluated short-horizon 
-predictive accuracy and model stability across different market 
-regimes and asset classes.
+Tail Episode Risk (TER/CTER) and systemic tail-risk measurement
 
-### 3. Monte Carlo Simulation for Risk & Derivatives Pricing
-Built Monte Carlo engines for portfolio risk simulation and 
-derivatives pricing — European and path-dependent options, 
-variance reduction techniques (antithetic variates, control 
-variates), and convergence analysis.
+Liquidity Risk Research
 
-### 4. Options Analytics and Volatility Surface Construction
-Modeled option payoffs and Greeks (Delta, Gamma, Vega, Theta, 
-Rho). Constructed and calibrated implied volatility surfaces 
-for vanilla and structured derivatives. Analyzed implied vs 
-realized volatility spreads across market conditions.
+ML-based liquidity risk measurement and forecasting
 
-### 5. Stress Testing & Scenario Analysis Framework
-Designed and executed stress testing frameworks under interest 
-rate, liquidity, credit spread, and macroeconomic shock 
-scenarios across fixed income and multi-asset portfolios. 
-Identified key risk sensitivities and tail exposures.
+Quantitative Risk Models
 
-### 6. Model Risk Validation (SR 11-7)
-Validated statistical and machine learning models against SR 
-11-7 guidelines — conceptual soundness reviews, input data 
-quality assessment, backtesting, model drift analysis, and 
-out-of-sample performance evaluation across different market 
-conditions.
+VaR, Expected Shortfall, stress testing, and model validation
 
-### 7. Fixed Income Risk & Duration Modeling
-Built fixed income risk analytics covering duration, convexity, 
-DV01, and key rate duration. Modeled portfolio sensitivity under 
-parallel and non-parallel yield curve shifts and interest rate 
-stress scenarios.
+Quantitative AI Engineering
 
-### 8. Machine Learning for Risk Estimation & Forecasting
-Applied XGBoost and LSTM models to financial time-series for 
-risk signal evaluation and volatility forecasting. Focused on 
-feature engineering, walk-forward validation, and avoiding 
-overfitting in predictive risk models.
+Computational methods, machine learning, and AI applications in quantitative finance
 
-### 9. Market Data Analysis and PnL Modeling
-Developed Python-based pipelines to process raw market data and 
-compute returns, volatility, PnL attribution, drawdown metrics, 
-and factor sensitivities across multi-asset portfolios.
+These projects are at different stages of development, empirical testing, and publication. Research hypotheses and proposed models are distinguished from validated empirical findings.
 
-### 10. Portfolio Risk Decomposition & Correlation Modeling
-Built portfolio risk decomposition frameworks covering 
-marginal VaR, component VaR, cross-asset correlations, and 
-factor sensitivities. Analyzed concentration risk and 
-diversification benefits under normal and stressed conditions.
+Education & Professional Qualifications
 
----
+MS in Financial Economics — University of Wisconsin–Madison
 
-## Software and Tools
+MSc in Financial Engineering — WorldQuant University (in progress)
 
-**Programming:** Python · R · SQL · Linux
+Master of Commerce — Finance & Taxation
 
-**Risk & Quant Methods:** VaR · CVaR · Expected Shortfall · 
-Monte Carlo Simulation · GARCH · HAR-RV · Stress Testing · 
-Scenario Analysis · Backtesting · SR 11-7 Model Validation · 
-Stochastic Processes · Econometrics
+Master of Arts — Economics
 
-**Libraries & Frameworks:** NumPy · Pandas · SciPy · 
-Statsmodels · Scikit-learn · XGBoost · Matplotlib · Plotly
-
-**Market Data Platforms:** Bloomberg Terminal · FactSet
-
-**Tools:** Git · PySpark · ETL Pipelines
-
----
-
-## Education & Credentials
-
-- MS Financial Economics — University of Wisconsin–Madison
-- Chartered Accountant (CA) — ICAI, India
-- FRM Candidate — GARP
-- CMSA — Corporate Finance Institute
-- CFA Investment Foundations® — CFA Institute
+Chartered Accountant (CA) — Institute of Chartered Accountants of India (ICAI)
 
 ---
 
